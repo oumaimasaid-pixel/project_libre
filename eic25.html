@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonEspace - Accueil</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating Bubbles -->
+    <div class="bubbles" id="bubbles"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🌈</div>
+                <span class="logo-text">MonEspace</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">
+                    <span>🏠</span>
+                    <span>Accueil</span>
+                </a>
+                <a href="about.html" class="nav-link">
+                    <span>ℹ️</span>
+                    <span>À propos</span>
+                </a>
+                <a href="contact.html" class="nav-link">
+                    <span>✉️</span>
+                    <span>Contact</span>
+                </a>
+            </div>
+
+            <a href="auth.html" class="btn-auth">
+                <span>🔐</span>
+                <span>Connexion</span>
+            </a>
+
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span id="menuIcon">☰</span>
+            </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link active">
+                <span>🏠</span>
+                <span>Accueil</span>
+            </a>
+            <a href="about.html" class="mobile-nav-link">
+                <span>ℹ️</span>
+                <span>À propos</span>
+            </a>
+            <a href="contact.html" class="mobile-nav-link">
+                <span>✉️</span>
+                <span>Contact</span>
+            </a>
+            <a href="auth.html" class="btn-auth" style="width: 100%; margin-top: 1rem;">
+                <span>🔐</span>
+                <span>Connexion</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="hero">
+                <span class="hero-emoji">🌈</span>
+                <h1 class="hero-title">Bienvenue sur MonEspace</h1>
+                <p class="hero-subtitle">Un environnement numérique bienveillant et adapté pour tous les enfants</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Personnalisable</h3>
+                    <p>Adaptez l'interface selon les besoins sensoriels de votre enfant</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Sécurisé</h3>
+                    <p>Un environnement sûr et protégé pour explorer en toute tranquillité</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">♿</div>
+                    <h3>Accessible</h3>
+                    <p>Conçu avec des options d'accessibilité complètes</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💚</div>
+                    <h3>Bienveillant</h3>
+                    <p>Une approche douce et respectueuse du rythme de chacun</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
